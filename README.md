@@ -14,8 +14,8 @@ I design end-to-end AI-powered automations and explore modern generative models 
 
 Added the `Thu 5 Nov 2026`
 
-Last update on Tue Dec 01 2026
+Last update on Thu Dec 03 2026
 
-**31 days before 2027 ⏱** days before new years
+**29 days before 2027 ⏱** days before new years
 
-🤖 This README.md is updated with pleasure, by KarimBot ❤️
+🤖 This README.md is updated with cruelty, by KarimBot ❤️
